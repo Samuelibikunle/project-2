@@ -1,0 +1,35 @@
+body{
+    background-image: url(./image/person-using-laptop.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+
+.sample{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    padding:0px;
+    margin-top: 15rem;
+}
+p span{
+    color: red;
+}
+p{
+    font-size: 1.5rem;
+    color: white;
+}
+.sample button{
+    background-color: blue;
+    border-radius: 12;
+    padding: 10px 40px;
+    border: none;
+    border-radius: 10%;
+    color: #fdfafa;
+
+}
+.sample button:hover{
+color: red;
+}
